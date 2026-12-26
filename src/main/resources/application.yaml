@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: youtube-mcp-server
+  ai:
+    mcp:
+      server:
+        protocol: STREAMABLE
+
+youtube:
+  watch-history-file: ${YOUTUBE_WATCH_HISTORY_FILE:./data/watch-history.txt}
+  channels:
+    - name: vibe_addictor
+      id: UCdHIDxDWiZRKH7r-b992wGg
